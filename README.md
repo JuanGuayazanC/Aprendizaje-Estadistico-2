@@ -46,6 +46,11 @@ Aprendizaje-Estadistico-2/
 
 Iván Mauricio Mendivelso Ramírez.
 
+## Herramientas
+
+- **R** — resolución de los talleres y parciales: distribuciones, intervalos de confianza y pruebas de hipótesis.
+- **R Markdown** — informes reproducibles renderizados en HTML.
+
 ## Cómo usar este repositorio
 
 Este repositorio no contiene código directamente: es una colección de repositorios independientes, uno por actividad, organizados por carpetas (`Talleres/`, `Parciales/`, `Recursos/`, `Proyectos/`). Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
