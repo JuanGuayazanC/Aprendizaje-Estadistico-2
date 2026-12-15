@@ -12,12 +12,12 @@ Escuela Colombiana de Ingeniería Julio Garavito
 ```
 Aprendizaje-Estadistico-2/
 ├── Talleres/
-│   ├── Taller-1-Espacio-Muestral-Moneda-APE2/
-│   ├── Taller-2-Distribuciones-y-Probabilidad-APE2/
-│   └── Taller-de-Repaso-Aproximacion-Normal-Binomial-APE2/
+│   ├── Espacio-Muestral-Moneda-APE2/
+│   ├── Distribuciones-de-Probabilidad-APE2/
+│   └── Aproximacion-Normal-a-la-Binomial-APE2/
 ├── Parciales/
-│   ├── Parcial-Distribucion-Muestral-y-TCL-APE2/
-│   └── Parcial-Intervalos-de-Confianza-Diamonds-APE2/
+│   ├── Distribucion-Muestral-y-TCL-APE2/
+│   └── Intervalos-de-Confianza-Diamonds-APE2/
 ├── Recursos/
 │   ├── Distribuciones-Continuas-y-Probabilidad-Conjunta-APE2/
 │   ├── Inferencia-Estadistica-Intervalos-y-TCL-APE2/

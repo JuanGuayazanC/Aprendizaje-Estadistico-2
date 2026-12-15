@@ -1,22 +1,22 @@
-[submodule "Talleres/Taller-1-Espacio-Muestral-Moneda-APE2"]
-	path = Talleres/Taller-1-Espacio-Muestral-Moneda-APE2
-	url = https://github.com/JuanGuayazanC/Taller-1-Espacio-Muestral-Moneda-APE2.git
+[submodule "Talleres/Espacio-Muestral-Moneda-APE2"]
+	path = Talleres/Espacio-Muestral-Moneda-APE2
+	url = https://github.com/JuanGuayazanC/Espacio-Muestral-Moneda-APE2.git
 	branch = main
-[submodule "Talleres/Taller-2-Distribuciones-y-Probabilidad-APE2"]
-	path = Talleres/Taller-2-Distribuciones-y-Probabilidad-APE2
-	url = https://github.com/JuanGuayazanC/Taller-2-Distribuciones-y-Probabilidad-APE2.git
+[submodule "Talleres/Distribuciones-de-Probabilidad-APE2"]
+	path = Talleres/Distribuciones-de-Probabilidad-APE2
+	url = https://github.com/JuanGuayazanC/Distribuciones-de-Probabilidad-APE2.git
 	branch = main
-[submodule "Talleres/Taller-de-Repaso-Aproximacion-Normal-Binomial-APE2"]
-	path = Talleres/Taller-de-Repaso-Aproximacion-Normal-Binomial-APE2
-	url = https://github.com/JuanGuayazanC/Taller-de-Repaso-Aproximacion-Normal-Binomial-APE2.git
+[submodule "Talleres/Aproximacion-Normal-a-la-Binomial-APE2"]
+	path = Talleres/Aproximacion-Normal-a-la-Binomial-APE2
+	url = https://github.com/JuanGuayazanC/Aproximacion-Normal-a-la-Binomial-APE2.git
 	branch = main
-[submodule "Parciales/Parcial-Distribucion-Muestral-y-TCL-APE2"]
-	path = Parciales/Parcial-Distribucion-Muestral-y-TCL-APE2
-	url = https://github.com/JuanGuayazanC/Parcial-Distribucion-Muestral-y-TCL-APE2.git
+[submodule "Parciales/Distribucion-Muestral-y-TCL-APE2"]
+	path = Parciales/Distribucion-Muestral-y-TCL-APE2
+	url = https://github.com/JuanGuayazanC/Distribucion-Muestral-y-TCL-APE2.git
 	branch = main
-[submodule "Parciales/Parcial-Intervalos-de-Confianza-Diamonds-APE2"]
-	path = Parciales/Parcial-Intervalos-de-Confianza-Diamonds-APE2
-	url = https://github.com/JuanGuayazanC/Parcial-Intervalos-de-Confianza-Diamonds-APE2.git
+[submodule "Parciales/Intervalos-de-Confianza-Diamonds-APE2"]
+	path = Parciales/Intervalos-de-Confianza-Diamonds-APE2
+	url = https://github.com/JuanGuayazanC/Intervalos-de-Confianza-Diamonds-APE2.git
 	branch = main
 [submodule "Recursos/Distribuciones-Continuas-y-Probabilidad-Conjunta-APE2"]
 	path = Recursos/Distribuciones-Continuas-y-Probabilidad-Conjunta-APE2
